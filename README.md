@@ -1,0 +1,2 @@
+# WN10-SO-000250
+STIG Implementation WN10-SO-000250
